@@ -54,18 +54,18 @@ h2, h3 { /*nedostajao je zarez*/
 }
 
 .rasprodano {
-    color: #adb5bd
-    text-decoration: line-through;
+    color: #adb5bd; /*dodao sam ; nakon što je bila navedena koja boja treba biti*/
+    text-decoration: line-through; /*umjesto none sam trebao napisati line-through*/
 }
 
-a[target="blank"] {
+a[target="_blank"] { /*u target=blank sam dodao donju crtu ispred blank*/
     color: #e76f51;
     font-weight: bold;
 }
 
 footer {
     background-color: #1d3557;
-    colour: white;
+    color: white; /*izbrisao sam slovo u u riječi colour jer se piše color*/
     font-size: 14px;
     text-align: center;
 }
