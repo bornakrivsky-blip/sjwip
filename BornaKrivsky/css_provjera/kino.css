@@ -47,7 +47,6 @@ h2, h3 { /*nedostajao je zarez*/
     font-family: Georgia, serif;
     color: #1d3557;
 }
-
 .termin { /*falio je slovo i u termin*/
     color: #6c757d;
     font-style: italic;
@@ -63,9 +62,22 @@ a[target="_blank"] { /*u target=blank sam dodao donju crtu ispred blank*/
     font-weight: bold;
 }
 
-footer {
+footer{
     background-color: #1d3557;
     color: white; /*izbrisao sam slovo u u riječi colour jer se piše color*/
     font-size: 14px;
     text-align: center;
 }
+section{ /*napravio sam cijeli novi dio sa section da imaju veličinu fonta 18px*/
+    font-size: 18px;
+    }
+    article > h3, h2{ /*dodao sam cijekli novi dio s article i da označava h2 i h3 s narančastom bojom*/
+    color: #e76f51;
+    }
+    section > h2{ /*isto sam dodao cijeli novi dio kako bi ostavio tamnoplavu boju na raspored projekcija, clanstvo i kako se uclaniti*/
+        color: #1d3557;
+    }
+    footer a{
+        color: #f4d35e;
+        text-decoration: none;
+    }
